@@ -2,15 +2,15 @@ Here are some notes of the project
 
 
 ## Assumption
-Text classification can be complicated when multi-class multi-label situation happens, so this project assume all lables are mutually exclusive, which means one text input only has one label.
+Text classification can be complicated when multi-class multi-label situation happens, so this project assume all labels are mutually exclusive, which means one text input only has one label.
 
 ## Text Preprocess
-Besides HTML decoding, following text cleaning steps are perfromed
+Besides HTML decoding, the following text cleaning steps are perfromed
 * converting all letters to lower case
-* removing remove punctuation and bad characters
+* removing punctuation and bad characters
 * removing stopwords
 
-For document-term matrix, one to three grams are inlcuded. 
+One to three grams are inlcuded in document-term matrix. 
 
 ## Model Selection
 Since performance is not the most important goal in the project, the model with the highest accuracy in the local test is chosen. In my test, Logistic Regression outperforms Multinomial Naive Bayes and Linear Support Vector Machine.
